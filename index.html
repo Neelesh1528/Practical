@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student blog about stars: their colours, life and brightest examples.">
+  <meta name="keywords" content="stars, astronomy, night sky, student blog">
+  <meta name="author" content="Your Name">
+  <title>Under the Stars | A night sky blog</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <style>
+    .demo { color: lightgreen; }  /* class */
+    #winner { color: violet; }    /* ID beats class */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Under the Stars</h1>
+    <p>Notes from a beginner stargazer</p>
+    <nav class="topnav">
+      <a href="#post">Blog</a>
+      <a href="#list">Bright stars</a>
+      <a href="#contact">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="row g-4">
+      <article id="post" class="col-12 col-lg-8">
+        <h2>What is a star?</h2>
+        <img src="stars.svg" alt="Stars and a crescent moon over hills" class="img-fluid rounded hero">
+        <p>A star is a huge ball of hot gas that makes its own light through nuclear fusion. The Sun is our nearest star.</p>
+        <h3>Star colours</h3>
+        <ul>
+          <li>Blue stars are the hottest</li>
+          <li>Yellow stars, like the Sun, are in between</li>
+          <li>Red stars are the coolest</li>
+        </ul>
+        <h3>Life of a Sun-like star</h3>
+        <ol>
+          <li>Nebula (cloud of gas and dust)</li>
+          <li>Protostar</li>
+          <li>Main sequence star</li>
+          <li>Red giant</li>
+          <li>White dwarf</li>
+        </ol>
+        <p>Read more at <a href="https://science.nasa.gov/universe/stars/" target="_blank" >NASA</a>.</p>
+      </article>
+
+      <aside class="col-12 col-lg-4">
+        <div class="box">
+          <h3>Which style wins?</h3>
+          <p>Element selector</p>
+          <p class="demo">Class beats element</p>
+          <p class="demo" id="winner">ID beats class</p>
+          <p class="demo" id="winner2" style="color: orange;">Inline beats them all</p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="list" class="mt-5">
+      <h2>Star poster shop (sample products)</h2>
+      <div class="table-responsive">
+        <table class="products" border="1" cellpadding="8" cellspacing="4">
+          <tr><th>Poster</th><th>About the star</th><th>Price (₹)</th></tr>
+          <tr><td>Sirius</td><td>Brightest star in the night sky</td><td class="num">199</td></tr>
+          <tr><td>Betelgeuse</td><td>Red supergiant in Orion</td><td class="num">249</td></tr>
+          <tr><td>Vega</td><td>Blue-white star in Lyra</td><td class="num">179</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="mt-5">
+      <h2>Contact me</h2>
+      <form class="box">
+        <label for="name">Name</label>
+        <input type="text" id="name" class="form-control" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" class="form-control" required>
+        <fieldset>
+          <legend>Have you used a telescope?</legend>
+          <label><input type="radio" name="scope"> Yes</label>
+          <label><input type="radio" name="scope" checked> No</label>
+        </fieldset>
+        <fieldset>
+          <legend>I like</legend>
+          <label><input type="checkbox"> Stars</label>
+          <label><input type="checkbox"> Planets</label>
+        </fieldset>
+        <label for="fav">Favourite star</label>
+        <select id="fav" class="form-select">
+          <option>Sun</option><option>Sirius</option><option>Vega</option><option>Betelgeuse</option>
+        </select>
+        <label for="msg">Message</label>
+        <textarea id="msg" class="form-control" rows="4"></textarea>
+        <button type="submit" class="send mt-3">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Your Name. <a href="#">Back to top</a></p>
+  </footer>
+</body>
+</html>

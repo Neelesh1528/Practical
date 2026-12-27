@@ -1,0 +1,46 @@
+html { font-size: 16px; scroll-behavior: smooth; }
+body { background: #0b1030; color: #e8ecff; font-family: Verdana, sans-serif; line-height: 1.6; }
+p { color: #c5ccf0; }
+header { background: #1b2260; text-align: center; padding: 2rem 1rem 0; }
+header h1 { color: white; font-size: 2.5rem; }
+header p { font-size: 1.1em; }
+h2 { border-bottom: 3px solid #ffd966; padding-bottom: 0.3em; }
+a { color: #ffd966; }
+footer { background: #050816; text-align: center; padding: 1rem; margin-top: 3rem; }
+
+.topnav { display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 0.75rem; }
+.topnav a { text-decoration: none; padding: 8px 16px; border-radius: 4px; }
+.topnav a:hover { background: #ffd966; color: #0b1030; }
+.topnav a:active { background: #d9a900; }
+
+header h1::before, header h1::after { content: " ★ "; color: #ffd966; }
+
+
+main { max-width: 1000px; margin-top: 30px; }
+.box { background: #161d4a; border: 2px solid #5663b8; border-radius: 8px; padding: 1.5em; margin: 0 0 20px; }
+
+.hero { width: 100%; margin-bottom: 1rem; animation: fadeIn 3s ease-in; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.products { width: 100%; border-collapse: separate; border-spacing: 4px; }
+.products th { background: #3440a0; text-align: center; }
+.products th, .products td { border: 1px solid #5663b8; padding: 10px; vertical-align: middle; }
+.products .num { text-align: right; }
+.products tr:hover td { background: #232c6b; }
+
+#contact form { max-width: 600px; }
+#contact label { display: block; margin-top: 0.8rem; }
+#contact fieldset label { display: inline-block; margin-right: 1rem; }
+#contact legend { font-size: 1rem; margin: 1rem 0 0; }
+.send { background: #ffd966; color: #0b1030; border: none; border-radius: 4px; padding: 10px 24px; transition: transform 0.2s; }
+.send:hover { transform: scale(1.08); }
+.send:active { transform: scale(0.96); }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 1.6rem; }
+  .topnav { flex-direction: column; gap: 0.25rem; }
+  .topnav a { width: 100%; }
+}
+@media (min-width: 992px) {
+  main { width: 90%; }
+}
